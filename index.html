@@ -10,18 +10,18 @@
 <meta property="og:locale" content="ja_JP">
 <meta property="og:title" content="Hankaku Space｜日本語入力中のSpaceを、いつでも半角に。">
 <meta property="og:description" content="入力モードを切り替える小さな手間を、静かになくすMac用メニューバーアプリ。">
-<meta property="og:url" content="https://matcha-gummi.github.io/hankaku-space/">
-<meta property="og:image" content="https://matcha-gummi.github.io/hankaku-space/site-assets/og-image.png">
+<meta property="og:url" content="https://hankaku.matcha-gummi.com/">
+<meta property="og:image" content="https://hankaku.matcha-gummi.com/site-assets/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Hankaku Spaceのトップページ。日本語入力中のSpaceを、いつでも半角に。">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Hankaku Space｜日本語入力中のSpaceを、いつでも半角に。">
 <meta name="twitter:description" content="入力モードを切り替える小さな手間を、静かになくすMac用メニューバーアプリ。">
-<meta name="twitter:image" content="https://matcha-gummi.github.io/hankaku-space/site-assets/og-image.png">
+<meta name="twitter:image" content="https://hankaku.matcha-gummi.com/site-assets/og-image.png">
 <meta name="twitter:image:alt" content="Hankaku Spaceのトップページ。日本語入力中のSpaceを、いつでも半角に。">
 <meta name="twitter:site" content="@tweeting_master">
-<link rel="canonical" href="https://matcha-gummi.github.io/hankaku-space/">
+<link rel="canonical" href="https://hankaku.matcha-gummi.com/">
 <link rel="icon" href="HankakuSpace/Assets.xcassets/AppIcon.appiconset/icon_32x32.png">
 <link rel="apple-touch-icon" href="HankakuSpace/Assets.xcassets/AppIcon.appiconset/icon_128x128@2x.png">
 <style>
@@ -30,6 +30,19 @@
 a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #39d4ff;outline-offset:5px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
 .disclosure h3{margin:0 0 12px;font-size:18px;color:#fff}.disclosure h4{margin:20px 0 8px;font-size:15px;color:#fff}.disclosure p{margin:8px 0}.disclosure ol{padding-left:1.6em;margin:10px 0}.disclosure li{margin:8px 0}
 </style>
+<script id="hankaku-domain-redirect">
+(() => {
+  const destination = "https://hankaku.matcha-gummi.com/";
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 4000);
+  fetch(destination, {mode: "no-cors", credentials: "omit", cache: "no-store", signal: controller.signal})
+    .then(() => {
+      clearTimeout(timeout);
+      location.replace(destination + location.search + location.hash);
+    })
+    .catch(() => clearTimeout(timeout));
+})();
+</script>
 </head>
 <body>
 <header class="hero" id="top">
